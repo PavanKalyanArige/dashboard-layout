@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Dashboard</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+        }
+
+        body {
+            background: #f4f6f8;
+        }
+        .sidebar {
+            width: 200px;
+            height: 100vh;
+            background: #273954;
+            color: white;
+            position: fixed;
+            padding: 25px 15px;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 5px;
+        }
+
+        .sidebar a:hover {
+            background: #3b82f6;
+        }
+        .main {
+            margin-left: 200px;
+            padding: 30px;
+        }
+
+        h1 {
+            margin-bottom: 25px;
+        }
+        .cards {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            width: 200px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .card h3 {
+            color: #64748b;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 25px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+        @media (max-width: 700px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+            }
+
+            .main {
+                margin-left: 0;
+            }
+
+            .cards {
+                flex-direction: column;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>Dashboard</h2>
+
+        <a href="#">Home</a>
+        <a href="#">Projects</a>
+        <a href="#">Employees</a>
+        <a href="#">Settings</a>
+    </div>
+
+    <div class="main">
+
+        <h1>Welcome To Organization👋</h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Employees</h3>
+                <p>25</p>
+            </div>
+
+            <div class="card">
+                <h3>Projects</h3>
+                <p>10</p>
+            </div>
+
+            <div class="card">
+                <h3>Tasks</h3>
+                <p>45</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
